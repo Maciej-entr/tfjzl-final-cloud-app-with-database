@@ -1,3 +1,14 @@
+# Online course app
+
+A Django site with online courses. Final project of a course in the IBM Full-Stack Software Developer programme,
+built on the course's starter code.
+
+My part is the exam feature: questions and answers in the database, handing in an exam, and a result
+page. It is in `onlinecourse/models.py`, `views.py`, `admin.py` and the templates.
+
+**Built with:** Python, Django, Bootstrap
+
+---
 
 **General Notes**
 
